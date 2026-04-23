@@ -24,3 +24,7 @@ git commit -m "Description"
 ```bash 
 git push
 ``` 
+or 
+```bash
+git push --set-upstream origin development
+```
